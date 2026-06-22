@@ -1,12 +1,14 @@
 # 04 输出解析器示例
 import sys
 import os
-from dotenv import load_dotenv
 
-load_dotenv()
+
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from shared.llm import llm
+from dotenv import load_dotenv
+load_dotenv()
+
 from langchain_core.output_parsers import StrOutputParser, JsonOutputParser
 from langchain_core.prompts import ChatPromptTemplate
 from pydantic import BaseModel, Field
